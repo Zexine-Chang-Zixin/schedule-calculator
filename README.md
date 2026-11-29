@@ -1,5 +1,5 @@
 # schedule-calculator
-计算机协会考核作业 - 课表解析工具
+课表解析工具
 # 课表解析与空闲时间段计算工具 (schedule-calculator)
 
 ## 功能介绍
